@@ -71,8 +71,8 @@ export default function DictionarySupportPage() {
                 no ads.
               </li>
               <li>
-                <strong>Currently a TestFlight beta</strong> — see the note at
-                the bottom of this page.
+                <strong>On the App Store</strong> — see the note at the bottom
+                of this page.
               </li>
             </ul>
           </section>
@@ -265,13 +265,12 @@ export default function DictionarySupportPage() {
             </p>
 
             <h3 className="text-xl font-semibold mb-2 text-black mt-6">
-              The app won&apos;t open, or TestFlight says the build expired
+              The app won&apos;t open
             </h3>
             <ul className="list-disc list-outside space-y-2 text-gray-700 pl-6">
               <li>
-                TestFlight builds expire after 90 days. Open TestFlight and
-                install the latest build — your history and favorites survive
-                the update.
+                Check the App Store for an update and install the latest version
+                — your history and favorites survive the update.
               </li>
               <li>
                 If a fresh build still misbehaves, email us with your iPhone
@@ -282,15 +281,21 @@ export default function DictionarySupportPage() {
 
           <hr className="border-gray-200 my-12" />
 
-          {/* Beta */}
+          {/* Distribution */}
           <section className="mb-12">
             <h2 className="text-3xl font-semibold mb-4 text-black">
-              This Is a Beta
+              Where to Get It
             </h2>
             <p className="text-gray-700">
-              Dictionary is distributed through Apple TestFlight. Beta builds
-              expire, may contain defects, and may change or be withdrawn at any
-              time without notice.
+              Dictionary is distributed through the{" "}
+              <a
+                href="https://apps.apple.com/us/app/dictionary-offline/id6796050413"
+                className="underline"
+              >
+                Apple App Store
+              </a>
+              . Your use of the App Store is also governed by Apple&apos;s own
+              terms and conditions.
             </p>
           </section>
 
