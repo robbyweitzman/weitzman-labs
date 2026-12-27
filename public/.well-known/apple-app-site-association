@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["BPN6M2PJ99.com.weitzmanlabs.dictionary"],
+        "components": [
+          { "/": "/dictionary/w/*", "comment": "A word shared from Dictionary opens its entry in the app. The legal and support pages stay on the web." }
+        ]
+      }
+    ]
+  }
+}
