@@ -31,11 +31,11 @@ interface Satellite {
 }
 
 const APPS = [
-  { icon: "/snapshot-icon-256x256.png", url: "https://trysnapshot.vercel.app/" },
-  { icon: "/hopescroll-icon-256x256.png", url: "https://tryhopescroll.vercel.app/" },
-  { icon: "/dictionary-icon-256x256.png", url: "https://dictionary-offline.vercel.app/" },
-  { icon: "/hug-icon-256x256.png", url: "https://sendahug.app/" },
-  { icon: "/tiramisu-icon-256x256.png", url: "https://trytiramisu.vercel.app/" },
+  { icon: "/snapshot-icon-256x256.png", url: "https://snapshot.weitzmanlabs.com/" },
+  { icon: "/hopescroll-icon-256x256.png", url: "https://hopescroll.weitzmanlabs.com/" },
+  { icon: "/dictionary-icon-256x256.png", url: "https://dictionary.weitzmanlabs.com/" },
+  { icon: "/hug-icon-256x256.png", url: "https://hug.weitzmanlabs.com/" },
+  { icon: "/tiramisu-icon-256x256.png", url: "https://tiramisu.weitzmanlabs.com/" },
 ] as const
 
 const LOGOS_PER_APP = 3

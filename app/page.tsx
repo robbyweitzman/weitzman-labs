@@ -12,34 +12,34 @@ const APPS = [
     description:
       "Log, rank, and map every tiramisu you eat. Follow friends to find the best slice.",
     icon: "/tiramisu-icon-256x256.png",
-    url: "https://trytiramisu.vercel.app/",
+    url: "https://tiramisu.weitzmanlabs.com/",
   },
   {
     name: "Dictionary",
     description: "The whole dictionary, offline.",
     icon: "/dictionary-icon-256x256.png",
-    url: "https://dictionary-offline.vercel.app/",
+    url: "https://dictionary.weitzmanlabs.com/",
   },
   {
     name: "Hug",
     description:
       "Send friends virtual hugs. You never know when someone needs a hug.",
     icon: "/hug-icon-256x256.png",
-    url: "https://sendahug.app/",
+    url: "https://hug.weitzmanlabs.com/",
   },
   {
     name: "HopeScroll",
     description:
       "Don't doomscroll, HopeScroll. Find inspiring quotes from history.",
     icon: "/hopescroll-icon-256x256.png",
-    url: "https://tryhopescroll.vercel.app/",
+    url: "https://hopescroll.weitzmanlabs.com/",
   },
   {
     name: "Snapshot",
     description:
       "Screenshot text → copy to clipboard, instantly. All done locally.",
     icon: "/snapshot-icon-256x256.png",
-    url: "https://trysnapshot.vercel.app/",
+    url: "https://snapshot.weitzmanlabs.com/",
   },
 ] as const
 
