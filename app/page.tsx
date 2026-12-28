@@ -8,13 +8,6 @@ export const metadata: Metadata = {
 
 const APPS = [
   {
-    name: "Tiramisu",
-    description:
-      "Log, rank, and map every tiramisu you eat. Follow friends to find the best slice.",
-    icon: "/tiramisu-icon-256x256.png",
-    url: "https://tiramisu.weitzmanlabs.com/",
-  },
-  {
     name: "Dictionary",
     description: "The whole dictionary, offline.",
     icon: "/dictionary-icon-256x256.png",
@@ -26,6 +19,13 @@ const APPS = [
       "Send friends virtual hugs. You never know when someone needs a hug.",
     icon: "/hug-icon-256x256.png",
     url: "https://hug.weitzmanlabs.com/",
+  },
+  {
+    name: "Tiramisu",
+    description:
+      "Log, rank, and map every tiramisu you eat. Follow friends to find the best slice.",
+    icon: "/tiramisu-icon-256x256.png",
+    url: "https://tiramisu.weitzmanlabs.com/",
   },
   {
     name: "HopeScroll",
