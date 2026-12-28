@@ -53,7 +53,10 @@ export default function SnapshotSupportPage() {
               <h3 className="font-semibold text-white mb-2">How to use Snapshot:</h3>
               <ol className="list-decimal list-outside space-y-2 text-gray-200 pl-6">
                 <li>Launch Snapshot (it appears in your menu bar)</li>
-                <li>Press ⌘⌥⇧4 (Command + Option + Shift + 4)</li>
+                <li>
+                  Press ⌥4 (Option + 4). If you installed Snapshot before version 1.1, your
+                  shortcut is still ⌘⌥⇧4 until you change it in Settings.
+                </li>
                 <li>Select the area containing text</li>
                 <li>Text is automatically copied to your clipboard</li>
                 <li>Paste anywhere with ⌘V</li>
@@ -100,27 +103,6 @@ export default function SnapshotSupportPage() {
                 </ol>
               </div>
             </div>
-            <div>
-              <h3 className="font-semibold text-white mb-2">
-                Why does Snapshot need Accessibility permission?
-              </h3>
-              <p className="text-gray-200 mb-3">
-                This permission allows Snapshot to register the global hotkey (⌘⌥⇧4). It's only
-                used for the hotkey and nothing else.
-              </p>
-              <div className="bg-black/30 p-4 rounded-lg">
-                <p className="font-semibold text-white mb-2">To grant permission:</p>
-                <ol className="list-decimal list-outside space-y-1 text-gray-200 text-sm pl-6">
-                  <li>Open <strong>System Settings</strong></li>
-                  <li>
-                    Go to <strong>Privacy & Security</strong> → <strong>Accessibility</strong>
-                  </li>
-                  <li>
-                    Enable the checkbox next to <strong>Snapshot</strong>
-                  </li>
-                </ol>
-              </div>
-            </div>
           </CardContent>
         </Card>
 
@@ -136,8 +118,9 @@ export default function SnapshotSupportPage() {
             <div>
               <h3 className="font-semibold text-white mb-2">Hotkey not working</h3>
               <ul className="list-disc list-outside space-y-1 text-gray-200 pl-6">
-                <li>Check that you've granted Accessibility permission (see above)</li>
-                <li>Make sure no other app is using ⌘⌥⇧4</li>
+                <li>Check your shortcut in Settings (click the menu bar icon → Settings)</li>
+                <li>Make sure no other app is using the same shortcut</li>
+                <li>On macOS 15.0 and 15.1, the default shortcut is ⌥⇧⌘4 instead of ⌥4</li>
                 <li>Try restarting Snapshot from the menu bar icon</li>
               </ul>
             </div>
@@ -145,20 +128,17 @@ export default function SnapshotSupportPage() {
               <h3 className="font-semibold text-white mb-2">No text being extracted</h3>
               <ul className="list-disc list-outside space-y-1 text-gray-200 pl-6">
                 <li>Ensure Screen Recording permission is granted</li>
-                <li>Try switching to "Accurate" mode in Settings for better results</li>
+                <li>Try selecting a slightly larger area</li>
                 <li>Make sure the screenshot contains clear, readable text</li>
                 <li>Snapshot works best with printed text, not handwriting</li>
               </ul>
             </div>
             <div>
               <h3 className="font-semibold text-white mb-2">Slow extraction</h3>
-              <p className="text-gray-200 mb-2">Typical extraction times:</p>
-              <ul className="list-disc list-outside space-y-1 text-gray-200 pl-6">
-                <li><strong>Fast mode</strong> (default): 0.1-0.3 seconds</li>
-                <li><strong>Accurate mode</strong>: 0.5-1 second</li>
-              </ul>
-              <p className="text-gray-200 mt-2">
-                You can change this in Settings (click menu bar icon → Settings).
+              <p className="text-gray-200">
+                Reading text usually takes less than a second. In the first minute after installing
+                or updating, macOS is still preparing its text recognition, so a capture can take a
+                couple of seconds, or up to a minute for a very large selection.
               </p>
             </div>
             <div>
@@ -201,8 +181,8 @@ export default function SnapshotSupportPage() {
             <div>
               <h3 className="font-semibold text-white mb-2">All processing on-device</h3>
               <p className="text-gray-200">
-                Snapshot doesn't store your screenshots or extracted text. Everything is processed
-                in memory and immediately discarded after copying to your clipboard.
+                Snapshot doesn't keep your screenshots or extracted text. The captured image is
+                deleted as soon as its text has been read.
               </p>
             </div>
             <div>
@@ -235,8 +215,7 @@ export default function SnapshotSupportPage() {
                   <strong>Disk Space:</strong> ~10 MB
                 </li>
                 <li>
-                  <strong>Permissions:</strong> Screen Recording (required), Accessibility (optional
-                  for hotkey)
+                  <strong>Permissions:</strong> Screen Recording (required), Notifications (optional)
                 </li>
               </ul>
             </div>
@@ -250,17 +229,6 @@ export default function SnapshotSupportPage() {
                 Traditional), Japanese, Korean, and many more.
               </p>
             </div>
-            <div>
-              <h3 className="font-semibold text-white mb-2">OCR Speed Benchmarks</h3>
-              <ul className="list-disc list-outside space-y-1 text-gray-200 pl-6">
-                <li>
-                  <strong>Fast mode:</strong> 0.1-0.3 seconds per screenshot
-                </li>
-                <li>
-                  <strong>Accurate mode:</strong> 0.5-1 second per screenshot
-                </li>
-              </ul>
-            </div>
           </CardContent>
         </Card>
 
@@ -271,7 +239,15 @@ export default function SnapshotSupportPage() {
           </CardHeader>
           <CardContent>
             <div>
-              <h3 className="font-semibold text-white mb-2">Version 1.0.0 (Current)</h3>
+              <h3 className="font-semibold text-white mb-2">Version 1.1.0 (Current)</h3>
+              <ul className="list-disc list-outside space-y-1 text-gray-200 pl-6 mb-6">
+                <li>More accurate text recognition, with no modes to choose between</li>
+                <li>Shorter menu and a single small settings window</li>
+                <li>Nothing runs in the background between captures</li>
+                <li>No longer asks for Accessibility access</li>
+                <li>New default shortcut for new installs: ⌥4</li>
+              </ul>
+              <h3 className="font-semibold text-white mb-2">Version 1.0.0</h3>
               <ul className="list-disc list-outside space-y-1 text-gray-200 pl-6">
                 <li>Initial release</li>
                 <li>Fast OCR text extraction (&lt;1 second)</li>
