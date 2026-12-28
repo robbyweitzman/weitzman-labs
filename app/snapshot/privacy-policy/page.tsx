@@ -15,7 +15,7 @@ export default function SnapshotPrivacyPolicyPage() {
             Privacy Policy for Snapshot - Screenshot-to-Text
           </h1>
           <p className="text-gray-400">
-            <strong>Last Updated:</strong> January 11, 2025
+            <strong>Last Updated:</strong> December 28, 2026
           </p>
         </header>
 
@@ -62,24 +62,25 @@ export default function SnapshotPrivacyPolicyPage() {
             <div className="mb-6">
               <h3 className="text-xl font-semibold mb-3 text-white">How it works:</h3>
               <ol className="list-decimal list-outside space-y-2 text-gray-200 pl-6">
-                <li>You trigger a screenshot capture using the hotkey (⌘⌥⇧4)</li>
-                <li>The screenshot is captured to your clipboard</li>
-                <li>Snapshot reads the image from your clipboard</li>
+                <li>You trigger a screenshot capture using your shortcut (⌥4 by default) or the menu
+                  bar icon</li>
+                <li>macOS saves the selected area to a temporary file in Snapshot's private folder</li>
+                <li>Snapshot reads the image and immediately deletes the file</li>
                 <li>
                   Text extraction occurs <strong>in memory</strong> using Apple's on-device Vision
                   OCR
                 </li>
-                <li>Extracted text is copied back to your clipboard</li>
-                <li>The image data is immediately discarded</li>
+                <li>Extracted text is copied to your clipboard, ready to paste</li>
+                <li>The image is discarded from memory</li>
               </ol>
             </div>
 
             <div className="bg-white/5 border border-white/10 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3 text-white">Key privacy principles:</h3>
               <ul className="list-disc list-outside space-y-2 text-gray-200 pl-6">
-                <li>No screenshots are saved or stored by Snapshot</li>
+                <li>No screenshots are kept: the temporary file is deleted as soon as it has been read</li>
                 <li>No extracted text is logged or retained</li>
-                <li>All processing happens in memory and is discarded immediately</li>
+                <li>Text recognition happens in memory, and the image is discarded afterwards</li>
                 <li>No data ever leaves your device</li>
               </ul>
             </div>
@@ -94,9 +95,12 @@ export default function SnapshotPrivacyPolicyPage() {
               <strong>Snapshot does NOT store any user data.</strong>
             </p>
             <ul className="list-disc list-outside space-y-2 text-gray-200 mb-6 pl-6">
-              <li>Screenshots are processed in memory only and never saved to disk</li>
+              <li>
+                Each screenshot is held in a temporary file on your Mac only until Snapshot has read
+                it, then deleted
+              </li>
               <li>Extracted text is not retained after being copied to clipboard</li>
-              <li>No files are created or saved containing user data</li>
+              <li>No other files containing user data are created</li>
               <li>
                 User preferences (e.g., hotkey settings, launch at login) are stored locally using
                 macOS UserDefaults
@@ -191,8 +195,8 @@ export default function SnapshotPrivacyPolicyPage() {
                     screenshot
                   </li>
                   <li>
-                    <strong>Data handling:</strong> Screenshot processed in memory, immediately
-                    discarded
+                    <strong>Data handling:</strong> Screenshot held in a temporary file, deleted as
+                    soon as it has been read
                   </li>
                   <li>
                     <strong>Managed by:</strong> macOS System Settings &gt; Privacy & Security &gt;
@@ -206,54 +210,19 @@ export default function SnapshotPrivacyPolicyPage() {
 
               <div className="bg-white/5 border border-white/10 rounded-lg p-6">
                 <h3 className="text-xl font-semibold mb-3 text-white">
-                  Accessibility Permission (Optional)
-                </h3>
-                <ul className="list-disc list-outside space-y-2 text-gray-200 pl-6">
-                  <li>
-                    <strong>Purpose:</strong> Only required if you want to use the global hotkey
-                    feature (⌘⌥⇧4)
-                  </li>
-                  <li>
-                    <strong>How it's used:</strong> Registers the keyboard shortcut to trigger
-                    screenshot capture
-                  </li>
-                  <li>
-                    <strong>Data handling:</strong> Only monitors the specific hotkey combination,
-                    nothing else
-                  </li>
-                  <li>
-                    <strong>Managed by:</strong> macOS System Settings &gt; Privacy & Security &gt;
-                    Accessibility
-                  </li>
-                  <li>
-                    <strong>Can be revoked:</strong> Yes, at any time (app will still work via menu
-                    bar)
-                  </li>
-                </ul>
-              </div>
-
-              <div className="bg-white/5 border border-white/10 rounded-lg p-6">
-                <h3 className="text-xl font-semibold mb-3 text-white">
                   Clipboard Access (Automatic)
                 </h3>
                 <ul className="list-disc list-outside space-y-2 text-gray-200 pl-6">
                   <li>
-                    <strong>Purpose:</strong> Read screenshot from clipboard, write extracted text to
-                    clipboard
+                    <strong>Purpose:</strong> Put the extracted text on your clipboard so you can paste
+                    it
                   </li>
                   <li>
                     <strong>How it's used:</strong> Only when you trigger a capture
                   </li>
                   <li>
-                    <strong>Data handling:</strong> Clipboard content is read temporarily and
-                    immediately discarded
-                  </li>
-                  <li>
-                    <strong>macOS 15.4+ note:</strong> macOS may show alerts when apps read clipboard
-                  </li>
-                  <li>
-                    <strong>Can be controlled:</strong> Yes, via System Settings &gt; Privacy &
-                    Security &gt; Paste from Other Apps
+                    <strong>Data handling:</strong> Snapshot only writes to your clipboard. It never
+                    reads what's on it
                   </li>
                 </ul>
               </div>
@@ -297,8 +266,8 @@ export default function SnapshotPrivacyPolicyPage() {
                 Apple's Vision framework
               </li>
               <li>
-                <strong>No Data Retention:</strong> Screenshots and text are processed in memory and
-                immediately discarded
+                <strong>No Data Retention:</strong> Screenshots are deleted as soon as they have been read,
+                and extracted text is not kept
               </li>
               <li>
                 <strong>No Network Access:</strong> App functions completely offline, no data
@@ -346,10 +315,6 @@ export default function SnapshotPrivacyPolicyPage() {
               <h3 className="text-xl font-semibold mb-3 text-white">Revoking permissions:</h3>
               <ul className="list-disc list-outside space-y-2 text-gray-200 pl-6">
                 <li>Screen Recording: System Settings &gt; Privacy & Security &gt; Screen Recording</li>
-                <li>Accessibility: System Settings &gt; Privacy & Security &gt; Accessibility</li>
-                <li>
-                  Clipboard: System Settings &gt; Privacy & Security &gt; Paste from Other Apps
-                </li>
                 <li>Notifications: System Settings &gt; Notifications</li>
               </ul>
             </div>
@@ -463,16 +428,15 @@ export default function SnapshotPrivacyPolicyPage() {
 
             <div className="bg-white/5 border border-white/10 rounded-lg p-6 mb-6">
               <h3 className="text-xl font-semibold mb-3 text-white">
-                When you press the hotkey (⌘⌥⇧4):
+                When you press your shortcut (⌥4 by default):
               </h3>
               <ol className="list-decimal list-outside space-y-2 text-gray-200 pl-6">
                 <li>macOS's native screenshot tool launches</li>
                 <li>You select an area on screen</li>
-                <li>Screenshot is saved to clipboard (by macOS)</li>
-                <li>Snapshot detects new image in clipboard</li>
-                <li>Snapshot reads the image data from clipboard</li>
+                <li>macOS saves the selected area to a temporary file in Snapshot's private folder</li>
+                <li>Snapshot reads the image and deletes the file</li>
                 <li>Apple Vision framework processes the image in memory</li>
-                <li>Text is extracted and copied to clipboard (replacing image)</li>
+                <li>Text is extracted and copied to your clipboard</li>
                 <li>Image data is released from memory</li>
                 <li>Brief notification shown (optional)</li>
               </ol>
@@ -481,8 +445,8 @@ export default function SnapshotPrivacyPolicyPage() {
             <div className="bg-black/30 border border-white/10 rounded-lg p-6 mb-4">
               <h3 className="text-xl font-semibold mb-3 text-white">Data flow:</h3>
               <pre className="text-gray-300 font-mono text-sm overflow-x-auto">
-{`Screen → macOS Screenshot Tool → Clipboard (image)
-       → Snapshot (reads image)
+{`Screen → macOS Screenshot Tool → Temporary file
+       → Snapshot (reads image, deletes file)
        → Apple Vision (in-memory OCR)
        → Clipboard (text)
        → Memory freed`}
@@ -545,13 +509,13 @@ export default function SnapshotPrivacyPolicyPage() {
           <section className="mb-12">
             <div className="bg-white/5 border border-white/10 rounded-lg p-6 text-center">
               <p className="text-gray-200 mb-2">
-                <strong>Privacy Policy Version:</strong> 1.0
+                <strong>Privacy Policy Version:</strong> 1.1
               </p>
               <p className="text-gray-200 mb-2">
-                <strong>Effective Date:</strong> November 1, 2025
+                <strong>Effective Date:</strong> December 28, 2026
               </p>
               <p className="text-gray-200">
-                <strong>Last Reviewed:</strong> January 11, 2025
+                <strong>Last Reviewed:</strong> December 28, 2026
               </p>
             </div>
           </section>
