@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Dictionary Support - Weitzman Labs",
   description:
-    "Help with Dictionary — the offline English dictionary for iPhone. Looking up words, history and favorites, where the definitions come from, and how to reach us.",
+    "Help with Dictionary — the offline English dictionary for iPhone and iPad. Looking up words, history and favorites, where the definitions come from, and how to reach us.",
 };
 
 export default function DictionarySupportPage() {
@@ -53,8 +53,8 @@ export default function DictionarySupportPage() {
               Getting Started
             </h2>
             <p className="text-gray-700 mb-4">
-              Dictionary is a free offline English dictionary for iPhone. There
-              is nothing to set up:
+              Dictionary is a free offline English dictionary for iPhone and
+              iPad. There is nothing to set up:
             </p>
             <ul className="list-disc list-outside space-y-2 text-gray-700 pl-6">
               <li>
@@ -82,10 +82,11 @@ export default function DictionarySupportPage() {
           {/* History and Favorites */}
           <section className="mb-12">
             <h2 className="text-3xl font-semibold mb-4 text-black">
-              History and Favorites
+              History, Favorites and Books
             </h2>
             <p className="text-gray-700 mb-4">
-              The app keeps two lists, both stored only on your iPhone:
+              The app keeps three lists, all stored only on your iPhone or
+              iPad:
             </p>
             <ul className="list-disc list-outside space-y-2 text-gray-700 pl-6">
               <li>
@@ -98,6 +99,10 @@ export default function DictionarySupportPage() {
                 Anything you want to keep permanently belongs here rather than
                 in History.
               </li>
+              <li>
+                <strong>Books</strong> — the books you add, each with the words
+                collected for it.
+              </li>
             </ul>
             <p className="text-gray-700 mt-4 mb-4">
               To remove things:
@@ -108,8 +113,8 @@ export default function DictionarySupportPage() {
                 Favorites.
               </li>
               <li>
-                <strong>Your entire history</strong> — tap{" "}
-                <strong>Clear</strong> in the History tab.
+                <strong>Your entire history</strong> — in History, tap the
+                gear button, then <strong>Clear history</strong>.
               </li>
               <li>
                 <strong>Everything</strong> — delete the app. Nothing of yours
@@ -187,8 +192,8 @@ export default function DictionarySupportPage() {
                 The app collects <strong>nothing</strong>. It makes no network
                 requests at all — there is no server to send anything to, no
                 account, no analytics, no crash reporting, and no trackers. The
-                words you look up and favorite never leave your iPhone. Full
-                detail in the{" "}
+                words you look up and favorite never leave your iPhone or iPad.
+                Full detail in the{" "}
                 <a
                   href="/dictionary/privacy-policy"
                   className="text-blue-600 hover:text-blue-500 underline"
@@ -274,7 +279,7 @@ export default function DictionarySupportPage() {
               </li>
               <li>
                 If a fresh build still misbehaves, email us with your iPhone
-                model and iOS version.
+                or iPad model and its iOS or iPadOS version.
               </li>
             </ul>
           </section>

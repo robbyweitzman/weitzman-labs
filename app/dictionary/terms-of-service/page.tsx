@@ -16,7 +16,7 @@ export default function DictionaryTermsOfServicePage() {
             Dictionary Terms of Service
           </h1>
           <p className="text-gray-500">
-            <strong>Last Updated:</strong> August 14, 2026
+            <strong>Last Updated:</strong> December 30, 2026
           </p>
         </header>
 
@@ -35,7 +35,7 @@ export default function DictionaryTermsOfServicePage() {
           {/* The App */}
           <section className="mb-12">
             <h2 className="text-3xl font-semibold mb-4 text-black">The App</h2>
-            <p className="text-gray-700">Dictionary is a free offline English dictionary for iPhone. There are no accounts, no subscriptions, and no in-app purchases. You may use it for any lawful purpose.</p>
+            <p className="text-gray-700">Dictionary is a free offline English dictionary for iPhone and iPad. There are no accounts, no subscriptions, and no in-app purchases. You may use it for any lawful purpose.</p>
           </section>
 
           <hr className="border-gray-200 my-12" />

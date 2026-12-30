@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Dictionary Privacy Policy - Weitzman Labs",
   description:
-    "Dictionary Privacy Policy - Dictionary collects nothing. No network requests, no accounts, no analytics. The words you look up never leave your iPhone.",
+    "Dictionary Privacy Policy - Dictionary collects nothing. No network requests, no accounts, no analytics. The words you look up never leave your iPhone or iPad.",
 };
 
 export default function DictionaryPrivacyPolicyPage() {
@@ -16,7 +16,7 @@ export default function DictionaryPrivacyPolicyPage() {
             Dictionary Privacy Policy
           </h1>
           <p className="text-gray-500">
-            <strong>Last Updated:</strong> August 14, 2026
+            <strong>Last Updated:</strong> December 30, 2026
           </p>
         </header>
 
@@ -35,10 +35,11 @@ export default function DictionaryPrivacyPolicyPage() {
           {/* Information We Collect */}
           <section className="mb-12">
             <h2 className="text-3xl font-semibold mb-4 text-black">Information We Collect</h2>
-            <p className="text-gray-700 mb-4">None. Dictionary makes no network requests of any kind — the entire dictionary is bundled inside the app — so there is no server to send anything to and no account to create. Two things are stored locally on your iPhone, for the app&apos;s own use:</p>
+            <p className="text-gray-700 mb-4">None. Dictionary makes no network requests of any kind — the entire dictionary is bundled inside the app — so there is no server to send anything to and no account to create. These are stored locally on your iPhone or iPad, for the app&apos;s own use:</p>
             <ul className="list-disc list-inside space-y-2 text-gray-700 ml-4">
               <li><strong>Words you look up</strong> — kept as a history list, capped at the 200 most recent, so you can find them again.</li>
               <li><strong>Words you favorite</strong> — kept as a list you control.</li>
+              <li><strong>Books you add</strong> — the title and dates of each book, and the words collected for it, kept until you delete them.</li>
             </ul>
           </section>
 
@@ -65,7 +66,7 @@ export default function DictionaryPrivacyPolicyPage() {
           {/* How Your Information Is Used */}
           <section className="mb-12">
             <h2 className="text-3xl font-semibold mb-4 text-black">How Your Information Is Used</h2>
-            <p className="text-gray-700">Your history and favorites are used only to draw those two screens on your own device. Nothing else.</p>
+            <p className="text-gray-700">Your history, favorites and books are used only to draw those screens on your own device and, for words you open, to rank them in your device&apos;s own search. Nothing else.</p>
           </section>
 
           <hr className="border-gray-200 my-12" />
@@ -81,7 +82,7 @@ export default function DictionaryPrivacyPolicyPage() {
           {/* Data Storage and Security */}
           <section className="mb-12">
             <h2 className="text-3xl font-semibold mb-4 text-black">Data Storage and Security</h2>
-            <p className="text-gray-700">History and favorites live in the app&apos;s private container on your iPhone, protected by iOS app sandboxing and device encryption. If you have iPhone backups turned on, that container is included in your Apple device backup, encrypted under your Apple account — we have no access to it and receive no copy.</p>
+            <p className="text-gray-700">Your history, favorites and books live in the app&apos;s private container on your iPhone or iPad, protected by iOS app sandboxing and device encryption. If you have iPhone or iPad backups turned on, that container is included in your Apple device backup, encrypted under your Apple account — we have no access to it and receive no copy.</p>
           </section>
 
           <hr className="border-gray-200 my-12" />
@@ -91,8 +92,9 @@ export default function DictionaryPrivacyPolicyPage() {
             <h2 className="text-3xl font-semibold mb-4 text-black">Data Deletion</h2>
             <p className="text-gray-700 mb-4">You can remove anything at any time, in the app, without contacting anyone:</p>
             <ul className="list-disc list-inside space-y-2 text-gray-700 ml-4">
-              <li><strong>A single word</strong> — swipe it away in History or Favorites.</li>
-              <li><strong>Your entire history</strong> — tap Clear in the History tab.</li>
+              <li><strong>A single word</strong> — swipe it away in History, in Favorites, or in a book.</li>
+              <li><strong>Your entire history</strong> — in History, tap the gear button, then Clear history. Favorites and books stay as they are.</li>
+              <li><strong>A book and its words</strong> — open the book, tap the ••• button, then Delete.</li>
               <li><strong>Everything</strong> — delete the app. Nothing of yours is stored anywhere else.</li>
             </ul>
           </section>
@@ -138,7 +140,7 @@ export default function DictionaryPrivacyPolicyPage() {
             <h2 className="text-3xl font-semibold mb-4 text-black">Summary</h2>
             <div className="bg-gray-50 border border-gray-200 rounded-lg p-6 mb-6">
               <p className="text-gray-700">
-                <strong>In short:</strong> the app collects nothing. It makes no network requests at all, there is no account to create, and the words you look up and favorite never leave your iPhone.
+                <strong>In short:</strong> the app collects nothing. It makes no network requests at all, there is no account to create, and the words you look up, favorite or collect for a book never leave your iPhone or iPad.
               </p>
             </div>
           </section>
